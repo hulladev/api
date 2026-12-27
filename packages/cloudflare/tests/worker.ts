@@ -1,6 +1,6 @@
 import { defineContract, response, route } from '@hulla/api'
 import { defineServer } from '@hulla/api/server'
-import { cloudflareAdapter } from '../dist/index'
+import { cloudflareAdapter } from '../src/index'
 
 const contract = defineContract({
   routes: { health: route.get('/health', { responses: { 200: response.json<string>() } }) },
