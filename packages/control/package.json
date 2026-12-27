@@ -1,6 +1,6 @@
 {
   "name": "@hulla/api-control",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "description": "Result-returning @hulla/api clients powered by @hulla/control",
   "license": "MIT",
   "repository": {

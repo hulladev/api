@@ -1,5 +1,13 @@
 # @hulla/api-express
 
+## 2.0.3
+
+### Patch Changes
+
+- Updated dependencies [8bc1ec4]
+  - @hulla/api@2.0.3
+  - @hulla/api-node@2.0.3
+
 ## 2.0.2
 
 ### Patch Changes
