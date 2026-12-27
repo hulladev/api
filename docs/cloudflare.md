@@ -33,7 +33,8 @@ fragments.
 
 ## Module Workers
 
-Use the adapter's `mount()` result as the default export's `fetch` method:
+Import the implementation at module scope and mount it once. Each request gets its own cancellation signal and
+context. The server creates a fallback signal during request handling when the incoming request needs one.
 
 ```ts
 // src/index.ts
