@@ -37,6 +37,7 @@
   },
   "devDependencies": {
     "@hulla/api": "workspace:*",
+    "miniflare": "4.20260730.0",
     "zod": "^4.4.3"
   },
   "peerDependencies": {

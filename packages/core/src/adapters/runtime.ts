@@ -57,7 +57,6 @@ const middlewareErrors = {
 }
 
 const emptyContext = Object.freeze({})
-const neverAborted = new AbortController().signal
 
 function compileRuntimeRoutes(contract: Contract, bindings: readonly ServerHandlerBinding[]): readonly RuntimeRoute[] {
   const errors = compileRuntimeErrors(contract)
@@ -130,7 +129,8 @@ async function executeRuntimeRoute(
   input: AdapterRouteInput,
   options: AdapterRuntimeOptions
 ): Promise<AdapterResponse> {
-  const signal = input.signal ?? neverAborted
+  // Workers require request scope even for a fallback cancellation signal.
+  const signal = input.signal ?? new AbortController().signal
   let phase: AdapterPhase = 'request'
   try {
     signal.throwIfAborted()
